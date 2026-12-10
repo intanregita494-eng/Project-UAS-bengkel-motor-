@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status Servis | Bengkel Motor Jaya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">Bengkel<span>Motor</span>Jaya</a>
+    <button id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav aria-label="Navigasi utama"><ul id="menu">
+      <li><a href="index.html" >Beranda</a></li>
+      <li><a href="booking.html" >Booking Servis</a></li>
+      <li><a href="status.html" class="active">Status Servis</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main class="container">
+  <section>
+    <h2>Cek status servis</h2>
+    <form id="form-cek" class="row" novalidate style="grid-template-columns:3fr 1fr;align-items:end">
+      <div><label for="kode">Kode booking</label><input id="kode" type="text" placeholder="BKG-123456"><span class="error" id="err-kode"></span></div>
+      <button class="btn" type="submit">Cek</button>
+    </form>
+    <div id="hasil-cek" class="panel hidden" style="margin-top:1rem" aria-live="polite"></div>
+  </section>
+
+  <section>
+    <h2>Daftar booking (panel bengkel)</h2>
+    <div class="toolbar">
+      <input type="search" id="cari" placeholder="Cari nama, plat, atau kode..." aria-label="Cari booking">
+      <select id="filter-status" aria-label="Filter status"><option value="">Semua status</option></select>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <caption class="hidden">Daftar booking servis</caption>
+        <thead><tr><th>Kode</th><th>Pemilik</th><th>Motor</th><th>Layanan</th><th>Jadwal</th><th>Total</th><th>Status</th><th>Aksi</th></tr></thead>
+        <tbody id="tabel-body"></tbody>
+      </table>
+    </div>
+    <p id="kosong" class="hidden" style="margin-top:1rem">Belum ada booking. <a href="booking.html">Buat booking pertama</a>.</p>
+  </section>
+</main>
+<footer><div class="container"><p>&copy; 2026 Bengkel Motor Jaya &middot; Jl. Raya Serang-Jakarta &middot; Buka Senin&ndash;Sabtu 08.00&ndash;17.00</p></div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/status.js"></script>
+</body></html>

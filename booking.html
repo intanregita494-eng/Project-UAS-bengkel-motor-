@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking Servis | Bengkel Motor Jaya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">Bengkel<span>Motor</span>Jaya</a>
+    <button id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav aria-label="Navigasi utama"><ul id="menu">
+      <li><a href="index.html" >Beranda</a></li>
+      <li><a href="booking.html" class="active">Booking Servis</a></li>
+      <li><a href="status.html" >Status Servis</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main class="container">
+  <section>
+    <h2>Booking servis</h2>
+    <p>Isi data motor dan pilih jadwal. Kode booking dipakai untuk memantau status.</p>
+    <div id="sukses" class="alert hidden" role="status"></div>
+    <div class="form-wrap">
+      <form id="form-booking" novalidate>
+        <div class="row">
+          <div class="field"><label for="nama">Nama pemilik</label><input id="nama" type="text" autocomplete="name"><span class="error" id="err-nama"></span></div>
+          <div class="field"><label for="hp">No. HP</label><input id="hp" type="tel" placeholder="08123456789"><span class="error" id="err-hp"></span></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="plat">Plat nomor</label><input id="plat" type="text" placeholder="A 1234 BC"><span class="error" id="err-plat"></span></div>
+          <div class="field"><label for="merk">Merk &amp; tipe motor</label><input id="merk" type="text" placeholder="Honda Beat 2020"><span class="error" id="err-merk"></span></div>
+        </div>
+        <fieldset class="field">
+          <legend>Pilih layanan</legend>
+          <div class="checks" id="pilihan-layanan"></div>
+          <span class="error" id="err-layanan"></span>
+        </fieldset>
+        <div class="row">
+          <div class="field"><label for="tanggal">Tanggal servis</label><input id="tanggal" type="date"><span class="error" id="err-tanggal"></span></div>
+          <div class="field"><label for="jam">Jam</label><select id="jam"><option value="">-- pilih jam --</option></select><span class="error" id="err-jam"></span></div>
+        </div>
+        <div class="field"><label for="keluhan">Keluhan (opsional)</label><textarea id="keluhan" rows="3"></textarea></div>
+        <button class="btn" type="submit">Kirim booking</button>
+      </form>
+
+      <aside class="panel" aria-live="polite">
+        <h3>Ringkasan biaya</h3>
+        <ul class="summary" id="ringkasan"><li>Belum ada layanan dipilih</li></ul>
+        <p class="total" id="total">Rp 0</p>
+        <small>Estimasi, belum termasuk suku cadang tambahan.</small>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer><div class="container"><p>&copy; 2026 Bengkel Motor Jaya &middot; Jl. Raya Serang-Jakarta &middot; Buka Senin&ndash;Sabtu 08.00&ndash;17.00</p></div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/booking.js"></script>
+</body></html>

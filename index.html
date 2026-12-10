@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda | Bengkel Motor Jaya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="container">
+    <a class="brand" href="index.html">Bengkel<span>Motor</span>Jaya</a>
+    <button id="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav aria-label="Navigasi utama"><ul id="menu">
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="booking.html" >Booking Servis</a></li>
+      <li><a href="status.html" >Status Servis</a></li>
+    </ul></nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <div>
+        <h1>Servis motor tanpa antre panjang.</h1>
+        <p>Pilih layanan, tentukan jam datang, lalu pantau progres motor Anda langsung dari ponsel.</p>
+        <a class="btn" href="booking.html">Booking servis sekarang</a>
+      </div>
+      <aside class="jobcard" aria-label="Contoh kartu servis">
+        <h3>Kartu Servis BKG-102938</h3>
+        <dl>
+          <dt>Kendaraan</dt><dd>Honda Beat &middot; A 1234 BC</dd>
+          <dt>Layanan</dt><dd>Ganti Oli, Servis Rem</dd>
+          <dt>Jadwal</dt><dd>Sabtu, 09:00</dd>
+        </dl>
+        <div class="steps"><span class="done">Menunggu</span><span class="done">Dikerjakan</span><span>Selesai</span><span>Diambil</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Layanan kami</h2>
+      <p>Harga sudah termasuk jasa pemasangan.</p>
+      <div class="grid" id="daftar-layanan"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Bengkel dalam angka</h2>
+      <div class="stats">
+        <div class="stat"><b data-target="0" id="stat-total">0</b>Total booking</div>
+        <div class="stat"><b data-target="0" id="stat-proses">0</b>Sedang dikerjakan</div>
+        <div class="stat"><b data-target="0" id="stat-selesai">0</b>Selesai</div>
+        <div class="stat"><b data-target="6" id="stat-layanan">0</b>Jenis layanan</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container"><p>&copy; 2026 Bengkel Motor Jaya &middot; Jl. Raya Serang-Jakarta &middot; Buka Senin&ndash;Sabtu 08.00&ndash;17.00</p></div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/index.js"></script>
+</body></html>
